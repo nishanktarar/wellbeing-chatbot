@@ -105,8 +105,7 @@ This method isolates the widget's styles and scripts from the parent page, makin
 
 #### Example (HTML or PHP file)
 
-```
-html
+```html
 <!DOCTYPE html>
 <html>
 <head>
